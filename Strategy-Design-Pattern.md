@@ -17,6 +17,6 @@ And we have the following restrictions:
 
 |   | Debit card |Credit card | QR | Bitcoins |
 |---|---|---|---|---|
-|Orange Card |    |   |   |   |
-|Sintindir   |   |   |   |   |
-|Marquet Pay |   |   |   |   |
+|Orange Card | Yes | No | No | Yes |
+|Sintindir   | Yes | Yest | No | No |
+|Marquet Pay | Yes | Yest | Yes | No |
