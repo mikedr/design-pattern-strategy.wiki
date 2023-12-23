@@ -1,3 +1,4 @@
+# Strategy Design Pattern
 ### Scenary to apply the strategy pattern
 Let's go to consider that we work in a company which has an application that creates digitial wallets. A digital wallet in this example is a mobile application which let the users pay goods and services through several payment methods:
 
